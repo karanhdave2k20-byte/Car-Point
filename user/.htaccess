@@ -1,0 +1,3 @@
+# Error Page
+
+ErrorDocument 404 http://localhost/Car-Point/user/404.html

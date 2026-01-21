@@ -1,0 +1,3 @@
+# Error Page
+
+ErrorDocument 404 http://localhost/car-point/dealership/404error.php
